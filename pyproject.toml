@@ -1,0 +1,19 @@
+[project]
+name = "tracekit"
+version = "0.1.0"
+description = "Add OpenTelemetry tracing to your AI agent, step by step (TheVectorForge companion repo)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Vikram Patel" }]
+requires-python = ">=3.10"
+dependencies = ["opentelemetry-api>=1.30", "opentelemetry-sdk>=1.30"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["tracekit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
